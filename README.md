@@ -13,18 +13,19 @@ An [Archipelago](https://archipelago.gg) integration for Iskallia's Minecraft mo
 3. *(Recommended)* Create a new instance of **Vault Hunters Official Modpack (3rd Ed)** in CurseForge, Modrinth, or whichever mod manager you use.
 4. Put `vhapmod.jar` in that instance's `mods` folder.
 5. Launch the game and create a **new** singleplayer world.
-6. Connect to your Archipelago server:
+6. Connect to your Archipelago server with the command:
    ```
    /apconnect <address> <port> <slotName>
    ```
+   Or through the Archipelago settings within the Vault Hunters Settings 
 7. Play!
 
 ###  Recommended Settings
 
 | Game Type | Suggestion |
 |---|---|
-| **Sync** (solo) | 20–25% archapela-bit chance |
-| **Async** | Lower the chance and turn off the *Auto Unlock Skills* option |
+| **Sync** (solo) | 20–25% archapela-bit chance, *Auto Unlock Skills* enabled, Lower than 25 Bounty Checks|
+| **Async** | Lower archapela-bit chance, *Auto Unlock Skills* disabled, Higher Bounty Checks is reasonable, but try not to go too high. Enable Base Trivia Only (Unless you think you know enough about games in the Multiworld|
 
 ---
 
@@ -47,7 +48,7 @@ Hosting a server has been tested and works correctly. Methods like Essentials an
 <details>
 <summary><b>I completed a check but forgot to connect to the AP server. Is the check lost?</b></summary>
 
-Most Locations now either block you from sending it, or will send when you do connect.
+Most Locations now either block you from sending it, or will send it when you do connect. 
 
 </details>
 
