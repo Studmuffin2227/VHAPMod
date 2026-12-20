@@ -1,8 +1,6 @@
 # Vault Hunters × Archipelago
 
-An [Archipelago](https://archipelago.gg) integration for Iskallia's Minecraft modpack, **Vault Hunters**.
-
-![Version](https://img.shields.io/badge/version-3.21.7-blue)
+An [Archipelago](https://archipelago.gg) integration for Iskallia's Minecraft modpack, **Vault Hunters**. ![Version](https://img.shields.io/badge/version-3.21.7-blue)
 
 ---
 
